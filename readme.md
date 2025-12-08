@@ -3,4 +3,4 @@
 1. Go to school
 1. Shop
 1. explore
-1. dancing
+1. dance
