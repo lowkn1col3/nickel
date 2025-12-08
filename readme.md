@@ -5,3 +5,4 @@
 1. explore
 1. dance
 2. singing
+3. nicole here
