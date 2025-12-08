@@ -4,3 +4,4 @@
 1. Shop
 1. explore
 1. dance
+2. singing
